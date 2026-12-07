@@ -1,0 +1,5 @@
+# name (mood): text
+luna (excited): Wait, wait, wait. Did you see that shooting star?
+pip (sleepy): Mmm, I was dreaming about pancakes.
+luna (sad): Oh. I think I broke your telescope.
+pip (happy): Yay, yay! Let's fix it together!
